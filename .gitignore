@@ -4,3 +4,10 @@ __pycache__/
 .env
 .venv/
 venv/
+
+.DS_Store
+.env
+node_modules/
+venv/
+.venv/
+__pycache__/
