@@ -1,0 +1,8 @@
+rank-bm25>=0.2.2
+numpy>=1.24
+scipy>=1.10
+transformers>=4.40
+sentencepiece>=0.2
+# torch: install the CPU build with
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+# datasets: only needed to rebuild data/ with python -m scripts.prepare_data
