@@ -6,7 +6,7 @@ A question-answering agent that retrieves and cites evidence, checks whether the
 
 Everything runs locally on a laptop with a 6 GB GPU (tested on an RTX 4050), using an open 7B model through Ollama. No cloud API is needed.
 
-The full write-up is in `paper/main.pdf` (LaTeX source: `paper/main.tex`).
+The full write-up is in `paper/KunwarKhurmi_Project_Report.pdf`.
 
 ---
 
